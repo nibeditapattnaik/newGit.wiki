@@ -1,3 +1,3 @@
 Welcome to the newGit wiki!
-# I want to do a desktop cross paltform application.
+# I want to do a advanced calculator application.
 **Any one wants to help me**
